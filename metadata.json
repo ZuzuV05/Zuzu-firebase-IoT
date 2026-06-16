@@ -1,0 +1,10 @@
+{
+  "name": "Zuzu Firebase IoT",
+  "description": "Sistem Kendali IoT Berbasis Firebase dengan fitur kontrol relay, monitoring sensor realtime, dan perintah suara.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
